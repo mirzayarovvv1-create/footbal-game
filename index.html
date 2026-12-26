@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FC 25 Penalty Shootout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="bar">
+      <div class="logo">FC<span>25</span> PENALTIES</div>
+
+      <div class="seg" id="playerSeg">
+        <button class="active" data-player="messi">Messi</button>
+        <button data-player="ronaldo">Ronaldo</button>
+        <button data-player="yamal">Yamal</button>
+      </div>
+
+      <div class="seg" id="roleModeSeg">
+        <button class="active" data-mode="auto">Navbat</button>
+        <button data-mode="kick">Faqat Tepish</button>
+        <button data-mode="gk">Faqat GK</button>
+      </div>
+
+      <div class="seg" id="diffSeg">
+        <button data-diff="easy">Oson</button>
+        <button class="active" data-diff="medium">O'rta</button>
+        <button data-diff="hard">Pro</button>
+      </div>
+
+      <div class="btns">
+        <button id="soundBtn">Ovoz: ON</button>
+        <button id="resetBtn" class="danger">Yangi o'yin</button>
+      </div>
+    </header>
+
+    <div class="stage">
+      <canvas id="c" width="1200" height="660"></canvas>
+
+      <div class="tv-score">
+        <div class="team"><span>YOU</span><strong id="youScore">0</strong></div>
+        <div class="mid" id="roleBadge">TEPING</div>
+        <div class="team"><span>CPU</span><strong id="cpuScore">0</strong></div>
+      </div>
+
+      <div class="shootout-strip">
+        <div class="row"><span>YOU</span><div id="youDots" class="dots"></div></div>
+        <div class="row"><span>CPU</span><div id="cpuDots" class="dots"></div></div>
+      </div>
+    </div>
+
+    <p class="tip" id="tipText">
+      Tepishda: darvoza ichiga bosing va torting (kuch + buralma). GK da: kursorni darvoza ichida yurgizing yoki bosing.
+    </p>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
